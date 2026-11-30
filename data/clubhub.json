@@ -1586,11 +1586,6 @@
   },
   {
    "event_id": 44,
-   "user_id": 1,
-   "status": "yes"
-  },
-  {
-   "event_id": 44,
    "user_id": 2,
    "status": "yes"
   },
@@ -1653,6 +1648,11 @@
    "event_id": 43,
    "user_id": 1,
    "status": "no"
+  },
+  {
+   "event_id": 44,
+   "user_id": 1,
+   "status": "maybe"
   }
  ]
 }
